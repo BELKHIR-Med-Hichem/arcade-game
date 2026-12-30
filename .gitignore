@@ -1,0 +1,18 @@
+# Java
+*.class
+# LaTeX
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+# STM32CubeIDE / TouchGFX
+Debug/
+Release/
+build/
+.metadata/
+# Editeurs
+.idea/
+.vscode/
